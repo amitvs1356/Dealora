@@ -1,0 +1,257 @@
+{
+  "provider": "Amazon",
+  "items": [
+    {
+      "provider": "Amazon",
+      "category": "General",
+      "title": "New Cable",
+      "price": 499,
+      "url": "https://www.amazon.in/dp/B0XYZ12345",
+      "cta": "Buy",
+      "image": "",
+      "id": "new-cable-0b89e3b3",
+      "ts": 1758187880,
+      "tags": [
+        "amazon"
+      ]
+    },
+    {
+      "provider": "Amazon",
+      "category": "General",
+      "title": "Mega Cable",
+      "price": 399,
+      "url": "https://www.amazon.in/dp/B0XYZ99999",
+      "cta": "Buy",
+      "image": "",
+      "id": "mega-cable-17535193",
+      "ts": 1758187880,
+      "tags": [
+        "amazon"
+      ]
+    },
+    {
+      "provider": "Amazon",
+      "category": "General",
+      "title": "Super Cable",
+      "price": 349,
+      "url": "https://www.amazon.in/dp/BO-NEW123",
+      "cta": "Buy",
+      "image": "",
+      "id": "super-cable-95953f34",
+      "ts": 1758187880,
+      "tags": [
+        "amazon"
+      ]
+    },
+    {
+      "provider": "Amazon",
+      "category": "General",
+      "title": "USB-C 65W Tester",
+      "price": 199,
+      "url": "https://www.amazon.in/dp/B0TESTUSB65",
+      "cta": "Buy",
+      "image": "",
+      "id": "usb-c-65w-tester-3ecc1994",
+      "ts": 1758187880,
+      "tags": [
+        "amazon"
+      ]
+    },
+    {
+      "provider": "Amazon",
+      "category": "General",
+      "title": "Test Power Bank",
+      "price": 1199,
+      "url": "https://www.amazon.in/dp/B0TESTPBANK",
+      "cta": "Buy",
+      "image": "",
+      "id": "test-power-bank-62ea4a1c",
+      "ts": 1758187880,
+      "tags": [
+        "amazon"
+      ]
+    },
+    {
+      "provider": "Amazon",
+      "category": "General",
+      "title": "My New Deal",
+      "price": 499,
+      "url": "https://www.amazon.in/dp/B0XXXXXXX",
+      "cta": "Buy",
+      "image": "",
+      "id": "my-new-deal-620cbf4e",
+      "ts": 1758187880,
+      "tags": [
+        "amazon"
+      ]
+    },
+    {
+      "provider": "Amazon",
+      "category": "General",
+      "title": "Sample Deal",
+      "price": 299,
+      "url": "https://www.amazon.in/dp/B0XXXXXXX",
+      "cta": "Buy",
+      "image": "",
+      "id": "sample-deal-ef9501f8",
+      "ts": 1758187880,
+      "tags": [
+        "amazon"
+      ]
+    },
+    {
+      "provider": "Amazon",
+      "category": "General",
+      "title": "Fast Charger 33W",
+      "price": 399,
+      "url": "https://www.amazon.in/dp/B0EXAMPLE",
+      "cta": "Buy",
+      "image": "",
+      "id": "fast-charger-33w-e302c299",
+      "ts": 1758187880,
+      "tags": [
+        "amazon"
+      ]
+    },
+    {
+      "provider": "Amazon",
+      "category": "General",
+      "title": "Promo Test X",
+      "price": 799,
+      "url": "https://www.amazon.in/dp/B0PROMO123",
+      "cta": "Buy",
+      "image": "",
+      "id": "promo-test-x-56c0cf65",
+      "ts": 1758187880,
+      "tags": [
+        "amazon"
+      ]
+    },
+    {
+      "provider": "Amazon",
+      "category": "General",
+      "title": "Promo Video X",
+      "price": 699,
+      "url": "https://www.amazon.in/dp/B0PROMO456",
+      "cta": "Grab",
+      "image": "",
+      "id": "promo-video-x-426bd4e6",
+      "ts": 1758187880,
+      "tags": [
+        "amazon"
+      ]
+    },
+    {
+      "provider": "Amazon",
+      "category": "General",
+      "title": "Promo Video Local",
+      "price": 699,
+      "url": "https://www.amazon.in/dp/B0PROMO789",
+      "cta": "Grab",
+      "image": "",
+      "id": "promo-video-local-36acb52f",
+      "ts": 1758187880,
+      "tags": [
+        "amazon"
+      ]
+    },
+    {
+      "provider": "Amazon",
+      "category": "General",
+      "title": "Real Product Title",
+      "price": 1299,
+      "url": "https://www.amazon.in/dp/REALASIN123",
+      "cta": "Buy",
+      "image": "",
+      "id": "real-product-title-915749f7",
+      "ts": 1758187880,
+      "tags": [
+        "amazon"
+      ]
+    },
+    {
+      "provider": "Amazon",
+      "category": "General",
+      "title": "Another Product",
+      "price": 999,
+      "url": "https://www.amazon.in/dp/ANOTHERASIN",
+      "cta": "Buy",
+      "image": "",
+      "id": "another-product-3ada52c7",
+      "ts": 1758187880,
+      "tags": [
+        "amazon"
+      ]
+    },
+    {
+      "provider": "Amazon",
+      "category": "General",
+      "title": "UI Button Test",
+      "price": 599,
+      "url": "https://www.amazon.in/dp/B0TESTUI123",
+      "cta": "Buy",
+      "image": "",
+      "id": "ui-button-test-a9d380d2",
+      "ts": 1758187880,
+      "tags": [
+        "amazon"
+      ]
+    },
+    {
+      "provider": "Amazon",
+      "category": "General",
+      "title": "Deal From Laptop",
+      "price": 499,
+      "url": "https://www.amazon.in/dp/B0ABCD1234",
+      "cta": "Buy",
+      "image": "",
+      "id": "deal-from-laptop-45953a03",
+      "ts": 1758187880,
+      "tags": [
+        "amazon"
+      ]
+    },
+    {
+      "provider": "Amazon",
+      "category": "General",
+      "title": "UI Deal",
+      "price": 499,
+      "url": "https://www.amazon.in/dp/B0UIDEAL123",
+      "cta": "Buy",
+      "image": "",
+      "id": "ui-deal-1a601e4d",
+      "ts": 1758187880,
+      "tags": [
+        "amazon"
+      ]
+    },
+    {
+      "provider": "Amazon",
+      "category": "General",
+      "title": "Real Deal 1757869492",
+      "price": 999,
+      "url": "https://www.amazon.in/dp/B0CXYZ",
+      "cta": "Buy",
+      "image": "",
+      "id": "real-deal-1757869492-7286bb2e",
+      "ts": 1758187880,
+      "tags": [
+        "amazon"
+      ]
+    },
+    {
+      "provider": "Amazon",
+      "category": "General",
+      "title": "Ship-Final 1757978595",
+      "price": 999,
+      "url": "https://www.amazon.in/dp/B0CXYZ",
+      "cta": "Buy",
+      "image": "",
+      "id": "ship-final-1757978595-ae5d646e",
+      "ts": 1758187880,
+      "tags": [
+        "amazon"
+      ]
+    }
+  ]
+}
